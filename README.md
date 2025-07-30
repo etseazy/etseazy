@@ -5,9 +5,12 @@
 ![Automation](https://img.shields.io/badge/Automation-Tally-green)
 
 # Hi, I’m Etseazy 👋
+## ⚡ Welcome to my digital mess
+> Dev by instinct. Projects by accident. Results? Surprisingly functional.
+> I'm a CS-AIML student who builds stuff that probably shouldn't work... but it does.
 
-🎓 Computer Science undergrad | 🤖 Aspiring AI Engineer | 🇮🇳 India  
-🌱 Currently exploring LLMs (Gemini, LangChain) and AI project deployment  
+🎓 Computer Science undergrad | 🤖 Aspiring Engineer | 🇮🇳 India  
+🌱 Currently exploring LLMs and AI project deployment  
 📬 Looking for internship opportunities to build real-world, impactful tech
 
 ---
