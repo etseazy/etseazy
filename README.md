@@ -18,7 +18,7 @@ I build software to understand how things work — from AI-powered research tool
 - **AI-NIDS** — a machine-learning-based network intrusion detection system using the CICIDS2017 dataset. The project explores network traffic classification and the challenges of detecting less common attack classes.
 - **Wayland / Umbriel** — exploring native display mirroring in a Wayland compositor, with the longer-term goal of contributing a robust implementation upstream.
 
-## Selected projects
+## Some of my projects
 
 ### [SkillBot](https://github.com/etseazy/skillbot)
 A multi-agent game AI project exploring classical search and deep reinforcement learning. Implements Minimax with alpha-beta pruning, as well as Deep Q-Network agents for Tic-Tac-Toe and Rock-Paper-Scissors.
